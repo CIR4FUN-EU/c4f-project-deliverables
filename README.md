@@ -1,2 +1,2 @@
 # c4f-project-deliverables
-Public deliverables
+Public deliverables - pdf documents
